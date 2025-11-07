@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.parqueadero.controller.EntradaController">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <children>
+      <Label text="REGISTRO DE ENTRADA" style="-fx-font-size: 20px; -fx-font-weight: bold;">
+         <VBox.margin>
+            <Insets bottom="10.0" />
+         </VBox.margin>
+      </Label>
+      
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <children>
+            <Label text="Capacidad:" />
+            <Label fx:id="lblCapacidad" text="Capacidad: 0/60" />
+         </children>
+      </HBox>
+      
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <children>
+            <Label text="Estado:" />
+            <Label fx:id="lblEstado" text="ESTADO: DISPONIBLE" />
+         </children>
+      </HBox>
+      
+      <Separator />
+      
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <children>
+            <Label text="Placa:" prefWidth="100.0" />
+            <TextField fx:id="txtPlaca" prefWidth="200.0" />
+            <Button fx:id="btnEscanearPlaca" text="Escanear Placa" />
+         </children>
+      </HBox>
+      
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <children>
+            <Label text="Nombre:" prefWidth="100.0" />
+            <TextField fx:id="txtNombre" prefWidth="200.0" />
+         </children>
+      </HBox>
+      
+      <HBox spacing="10" alignment="CENTER_LEFT">
+         <children>
+            <Label text="Correo:" prefWidth="100.0" />
+            <TextField fx:id="txtCorreo" prefWidth="300.0" promptText="correo@ejemplo.com" />
+         </children>
+      </HBox>
+      
+      <Button fx:id="btnRegistrarEntrada" text="Registrar Entrada" prefWidth="200.0" style="-fx-font-size: 14px;">
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </Button>
+      
+      <Separator />
+      
+      <Label text="TICKET GENERADO:" style="-fx-font-size: 16px; -fx-font-weight: bold;">
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+      </Label>
+      
+      <VBox fx:id="vboxQR" alignment="CENTER" spacing="10">
+         <padding>
+            <Insets top="10.0" />
+         </padding>
+      </VBox>
+   </children>
+</VBox>
+
+
+
+
+
